@@ -5,6 +5,10 @@ const Navbar = () => {
   return (
     <div className="navbar">
 
+        <div> 
+          <p>Aldriech.v </p>
+        </div>
+
         <div className="nav-links">
           <ul>
               <li><a href="#home">Home</a></li>
