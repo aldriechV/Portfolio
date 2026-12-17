@@ -10,6 +10,8 @@ import Landing from './components/Landing/Landing'
 const App = () => {
   return (
     // Components for NavBar, Projects, and Contacts are over here 
+    <Navbar />
+    /*
     <div className={`container`}>
       <Navbar/>
       <div className='home' id='home'>
@@ -25,6 +27,7 @@ const App = () => {
       <Contact/>
 
     </div>
+    */
   )
 }
 

@@ -1,24 +1,44 @@
-import './Navbar.css'
+import { Link, NavLink } from 'react-router-dom';
+import './Navbar.css';
 
-const Navbar = () => {
+export default function Navbar(){
+  const linkClass = ({ isActive }) =>
+    isActive ? 'nav-link active' : 'nav-link';
 
   return (
-    <div className="navbar">
+    <header className="navbar">
+      <nav className="navbar-inner">
+        <Link to="/" className='nav-brand'>
+          aldriech.
+        </Link>
 
-        <div> 
-          <p>Aldriech.v </p>
-        </div>
+          <div className="nav-links">
+            <NavLink to="/" end className={linkClass}>
+              home
+            </NavLink>
 
-        <div className="nav-links">
-          <ul>
-              <li><a href="#home">Home</a></li>
-              <li><a href="#projects">Projects</a></li>
-              <li><a href="#contact">Contact Me</a></li>
-          </ul>
-        </div>
-    </div>
-  )
-  
+             <NavLink to="/projects" end className={linkClass}>
+              projects
+            </NavLink>
+
+             <NavLink to="/experience" end className={linkClass}>
+              experience
+            </NavLink>
+
+             <NavLink to="/contact" end className={linkClass}>
+              contact
+            </NavLink>
+
+             <a href="/resume.pdf"
+             target="_blank"
+             rel="noreferrer"
+             className="nav-link"
+             >
+              resume
+             </a>
+
+          </div>
+        </nav>
+    </header>
+  ); 
 }
-
-export default Navbar
