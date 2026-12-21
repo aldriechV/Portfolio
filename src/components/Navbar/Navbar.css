@@ -1,16 +1,27 @@
 .navbar {
-    width: 100%;
-    position: fixed;
-    background: transparent;
-    color: #F4F7F9;
-    display: flex;
-    align-items: right;
-    justify-content: space-between;
-    padding: 15px 7%;
-    top:0;
-    box-sizing: border-box;
-    z-index: 2;
+  width: 100%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
+
+.navbar-inner {
+  width: 100%;
+  max-width: 1150px; /* increase this (or set to none) to push links further toward the edges */
+  margin: 0 auto;
+  padding: 28px 32px 16px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: auto; /* guarantees links stick to the far right of the container */
+}
+
 .logo{
     width: 160px;
     cursor: pointer;
@@ -40,10 +51,3 @@ ul li{
     margin-left: 40px;
     
 }
-.nav-links {
-  position: absolute; 
-  right: 1%;
-  transform: translateX(-50%);
-  display: flex;
-  gap: 30px;
-}   

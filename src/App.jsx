@@ -8,11 +8,7 @@ import Contact from './components/ContactMe/Contact'
 import Landing from './components/Landing/Landing'
 
 function HomePage() {
-  return (
-    <div className='home' id='home'>
-      <Landing />
-    </div>
-  )
+  return <Landing />;
 }
 
 function ProjectsPage() {

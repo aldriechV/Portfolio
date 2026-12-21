@@ -1,3 +1,10 @@
+body {
+  margin: 0;
+  background-color: #171615;
+  color: #edeae4;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
 .navbar {
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
