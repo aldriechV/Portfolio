@@ -50,7 +50,7 @@ const Landing = () => {
         {/* Right: Framed 4:5 portrait */}
         <figure className="homePhoto">
           <div className="homePhotoFrame">
-            <img src={landingImage} alt="Aldriech at Osaka Castle" />
+            <img src={landingImage} alt="Me at Osaka Castle" />
           </div>
           <figcaption>Osaka Castle, Japan</figcaption>
         </figure>
